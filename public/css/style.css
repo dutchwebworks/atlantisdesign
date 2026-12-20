@@ -108,10 +108,7 @@ body {
     }
 }
 
-td,
-textarea,
-select,
-input {
+:where(td, textarea, select, input) {
     font: 1em Verdana, Helvetica, Arial, sans-serif;
 }
 
@@ -127,9 +124,11 @@ iframe {
     height: auto;
 }
 
-a img {
-    border: none;
-    margin: 0;
+a:has(img) {
+    img {
+        border: none;
+        margin: 0;
+    }
 }
 
 .astro-code {
@@ -198,7 +197,7 @@ dl.youTubes {
         background: url(/upload/youtube_icon.gif) no-repeat top left;
 
         a {
-            color: var(--clr-secondary) !important;
+            color: var(--clr-secondary);
             font-size: 1.2em;
             font-weight: bold;
         }
@@ -423,10 +422,7 @@ form {
         text-decoration: underline;
     }
 
-    h1 a:visited,
-    h2 a:visited,
-    h3 a:visited,
-    h4 a:visited {
+    :where(h1, h2, h3, h4) a:visited {
         color: var(--clr-dark-blue-alt);
         background-color: transparent;
     }
@@ -459,27 +455,23 @@ form {
     padding: 0 30px 0 0;
 }
 
-#intro a:link,
-.content a:link {
+:where(#intro, .content) a:link {
     color: var(--clr-primary);
     text-decoration: underline;
     text-align: left;
 }
 
-#intro a:hover,
-.content a:hover {
+:where(#intro, .content) a:hover {
     text-decoration: none;
 }
 
-#main ul,
-#side ul {
+:where(#main, #side) ul {
     list-style: none;
     margin-inline-start: 10px;
     padding: 0;
 }
 
-#main ul li,
-#side ul li {
+:where(#main, #side) ul li {
     list-style: none;
     background-image: url(/img/arrow1.gif);
     background-position: left 2px;
@@ -804,8 +796,7 @@ img.gallery_large {
         height: 100px;
     }
 
-    input.validateRequired,
-    textarea.validateRequired {
+    :where(input, textarea).validateRequired {
         background: var(--clr-pale-blue);
     }
 
