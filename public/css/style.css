@@ -143,8 +143,8 @@ code {
     font-weight: bold;
     font-size: 1.3em;
     padding: 10px;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    margin-block-start: 10px;
+    margin-block-end: 10px;
     display: block;
     overflow: auto;
 }
@@ -155,7 +155,7 @@ strong {
 }
 
 abbr {
-    border-bottom: 1px dotted var(--clr-purple);
+    border-block-end: 1px dotted var(--clr-purple);
 }
 
 object {
@@ -163,13 +163,13 @@ object {
 }
 
 h3.attention {
-    margin-left: 10px;
-    padding-left: 25px !important;
+    margin-inline-start: 10px;
+    padding-inline-start: 25px !important;
 }
 
 .attention {
-    padding-left: 25px;
-    padding-top: 15px;
+    padding-inline-start: 25px;
+    padding-block-start: 15px;
     background: url(/img/attention.gif) no-repeat left 10px;
 }
 
@@ -177,8 +177,8 @@ h3.attention {
 ============================================== */
 
 object#iTunesList {
-    margin-bottom: 20px;
-    margin-left: 40px;
+    margin-block-end: 20px;
+    margin-inline-start: 40px;
 }
 
 /* icons 
@@ -194,8 +194,8 @@ object#iTunesList {
 ============================================== */
 
 dl.youTubes dt {
-    padding-left: 20px;
-    margin-bottom: 5px;
+    padding-inline-start: 20px;
+    margin-block-end: 5px;
     background: url(/upload/youtube_icon.gif) no-repeat top left;
 }
 
@@ -207,8 +207,8 @@ dl.youTubes dt a {
 
 dl.youTubes dd {
     padding: 0;
-    margin-left: 20px;
-    margin-bottom: 20px;
+    margin-inline-start: 20px;
+    margin-block-end: 20px;
     font-size: 1em;
     line-height: 1.4em;
 }
@@ -232,7 +232,7 @@ form textarea {
     @media screen and (max-width: 960px) {
         height: 217px;
         position: relative;
-        left: -10px;
+        inset-inline-start: -10px;
         background: url(/img/mainbg-small.jpg) repeat-x var(--clr-white) left 0;
     }
 }
@@ -256,7 +256,7 @@ form textarea {
 ============================================== */
 
 .content a[rel="link"] {
-    padding-right: 15px;
+    padding-inline-end: 15px;
     background-image: url(/img/external.gif);
     background-position: center right;
     background-repeat: no-repeat;
@@ -294,7 +294,7 @@ form textarea {
 
 #nav li {
     display: inline;
-    padding-right: 20px;
+    padding-inline-end: 20px;
 }
 
 #nav a {
@@ -332,7 +332,7 @@ form textarea {
 #main ul,
 #main p,
 #main table {
-	margin-left: 10px;
+	margin-inline-start: 10px;
 }
 */
 
@@ -349,8 +349,8 @@ form textarea {
     font-size: 2rem;
     font-weight: bold;
     line-height: 2.5rem;
-    margin-right: 10px;
-    margin-bottom: 20px;
+    margin-inline-end: 10px;
+    margin-block-end: 20px;
 }
 
 .sIFR-hasFlash h1 {
@@ -367,27 +367,27 @@ form textarea {
     color: var(--clr-white);
     margin: 0px 0 10px 0;
     padding: 10px 5px 10px 10px;
-    clear: left;
+    clear: inline-start;
     border-radius: 8px;
     background: rgb(96, 20, 105);
     background: linear-gradient(0deg, rgba(96, 20, 105, 1) 0%, rgba(119, 25, 130, 1) 100%);
 
     @media screen and (max-width: 960px) {
-        padding-bottom: 6px;
+        padding-block-end: 6px;
     }
 }
 
 .content h3 {
     font-size: 1.4em;
     font-weight: bold;
-    margin-bottom: 5px;
+    margin-block-end: 5px;
     color: var(--clr-primary);
 }
 
 .content h4 {
     font-size: 1.2em;
     font-weight: bold;
-    margin-bottom: 5px;
+    margin-block-end: 5px;
 }
 
 .content #c2 h4 {
@@ -402,22 +402,22 @@ form textarea {
 }
 
 .content ul {
-    margin-bottom: 30px;
-    margin-left: 10px;
+    margin-block-end: 30px;
+    margin-inline-start: 10px;
     line-height: normal;
 }
 
 .content ul li {
     list-style: square;
-    margin-bottom: 5px;
+    margin-block-end: 5px;
     font-size: 1.1em;
     line-height: 1.5em;
 }
 
 .content p {
-    margin-top: 0;
-    margin-bottom: 20px;
-    margin-right: 10px;
+    margin-block-start: 0;
+    margin-block-end: 20px;
+    margin-inline-end: 10px;
     font-size: 1.2em;
     line-height: 1.5em;
 }
@@ -428,11 +428,11 @@ form textarea {
 
 .content code {
     font-size: 1.2em;
-    margin-left: 10px;
+    margin-inline-start: 10px;
 }
 
 .content p code {
-    margin-left: 0px;
+    margin-inline-start: 0px;
 }
 
 #intro a:link,
@@ -471,7 +471,7 @@ form textarea {
 #main ul,
 #side ul {
     list-style: none;
-    margin-left: 10px;
+    margin-inline-start: 10px;
     padding: 0;
 }
 
@@ -491,7 +491,7 @@ form textarea {
 
 .article h3 {
     color: var(--clr-secondary);
-    margin-top: 20px !important;
+    margin-block-start: 20px !important;
 }
 
 .article h4 {
@@ -517,8 +517,8 @@ form textarea {
 
 span.sIFR-alternate {
     position: absolute;
-    left: 0;
-    top: 0;
+    inset-inline-start: 0;
+    inset-block-start: 0;
     width: 0;
     height: 0;
     display: block;
@@ -542,13 +542,13 @@ table.design caption {
     text-align: left;
     font-size: 1.1em;
     font-weight: bold;
-    margin-left: 10px;
+    margin-inline-start: 10px;
 }
 
 table.design th {
-    padding-top: 10px;
+    padding-block-start: 10px;
     text-align: left;
-    border-bottom: 1px solid var(--clr-secondary);
+    border-block-end: 1px solid var(--clr-secondary);
     color: var(--clr-secondary);
     padding: 20px 10px 5px 5px;
     font-size: 1.4em;
@@ -562,8 +562,8 @@ table.design tr:nth-child(odd) td {
 table.design td {
     padding: 5px 10px 5px 5px;
     vertical-align: top;
-    padding-bottom: 5px;
-    padding-right: 10px;
+    padding-block-end: 5px;
+    padding-inline-end: 10px;
     font-size: 1.2em;
     line-height: 1.5em;
 }
@@ -586,7 +586,7 @@ table.design td.design__date {
 .photo {
     width: 150px;
     margin: 0 10px 10px 0;
-    float: left;
+    float: inline-start;
 }
 
 .photo img {
@@ -599,16 +599,16 @@ table.design td.design__date {
 .bookReview {
     margin: 10px 0 0px 0px;
     padding: 0 0 0 0px;
-    border-bottom: 1px solid var(--clr-purple);
+    border-block-end: 1px solid var(--clr-purple);
     overflow: hidden;
 }
 
 .bookReview h3 {
-    margin-top: 15px !important;
+    margin-block-start: 15px !important;
 }
 
 .bookReview img {
-    margin-bottom: 20px;
+    margin-block-end: 20px;
 }
 
 /* Image gallery 
@@ -624,8 +624,8 @@ img.gallery_large {
 
 .gallery_detail a.page_current {
     font-size: 1.5em;
-    padding-right: 5px;
-    padding-left: 5px;
+    padding-inline-end: 5px;
+    padding-inline-start: 5px;
     text-decoration: none;
     font-weight: bold;
 }
@@ -646,13 +646,13 @@ img.gallery_large {
 #intro blockquote {
     margin: 0 10px;
     padding: 0;
-    padding-right: 20px;
+    padding-inline-end: 20px;
 
     background: url(/img/qoute.gif) no-repeat right bottom;
 }
 
 #intro blockquote p {
-    padding-left: 30px;
+    padding-inline-start: 30px;
     font-size: 1.2em;
     font-weight: bold;
     color: var(--clr-primary);
@@ -687,22 +687,22 @@ img.gallery_large {
 
     @media screen and (max-width: 960px) {
         width: auto;
-        padding-top: 30px;
-        padding-bottom: 0;
-        margin-left: 10px;
-        margin-right: 10px;
+        padding-block-start: 30px;
+        padding-block-end: 0;
+        margin-inline-start: 10px;
+        margin-inline-end: 10px;
     }
 }
 
 #footerContent menu {
     margin: 0;
     padding: 0;
-    margin-left: 0px;
+    margin-inline-start: 0px;
 }
 
 #footerContent li {
     display: inline;
-    padding-right: 15px;
+    padding-inline-end: 15px;
 
     @media screen and (max-width: 960px) {
         line-height: 2em;
@@ -736,7 +736,7 @@ img.gallery_large {
 ============================================== */
 
 #webBadges {
-    float: left;
+    float: inline-start;
     margin: 20px 0 20px 0px;
     padding: 0;
     width: 600px;
@@ -748,7 +748,7 @@ img.gallery_large {
 }
 
 #webBadges img {
-    margin-right: 20px;
+    margin-inline-end: 20px;
 }
 
 
@@ -777,7 +777,7 @@ img.gallery_large {
 }
 
 #contactForm {
-    margin-bottom: 20px;
+    margin-block-end: 20px;
 }
 
 #contactForm p {
@@ -786,7 +786,7 @@ img.gallery_large {
 
 #contactForm label {
     display: block;
-    float: left;
+    float: inline-start;
     width: 80px;
 }
 
@@ -829,9 +829,9 @@ img.gallery_large {
 }
 
 .float_left {
-    float: left;
-    margin-right: 10px;
-    margin-bottom: 5px;
+    float: inline-start;
+    margin-inline-end: 10px;
+    margin-block-end: 5px;
 }
 
 .center {
@@ -839,9 +839,9 @@ img.gallery_large {
 }
 
 .float_right {
-    float: right;
-    margin-left: 10px;
-    margin-bottom: 5px;
+    float: inline-end;
+    margin-inline-start: 10px;
+    margin-block-end: 5px;
 }
 
 .left {
