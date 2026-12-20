@@ -9,3 +9,35 @@
         <span class="head">WEBdesign</span>&amp; the Mac
     </h2>
 </header>
+
+<style>
+    #header {
+        height: 11.563rem; /* 185px */
+        overflow: hidden;
+
+        @media screen and (max-width: 60rem) /* 960px */ {
+            height: 13.563rem; /* 217px */
+            position: relative;
+            inset-inline-start: -0.625rem; /* -10px */
+            background: url(/img/mainbg-small.jpg) repeat-x var(--clr-white) left 0;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        h1 {
+            display: none;
+        }
+
+        h2#tagline {
+            display: none;
+
+            span.head {
+                font-family: Verdana;
+                color: var(--clr-secondary);
+                font-size: 2em;
+            }
+        }
+    }
+</style>

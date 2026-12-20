@@ -5,3 +5,43 @@ import Menu from "./Menu.astro";
 <nav id="nav" class="grid_16">
     <Menu />
 </nav>
+
+<style>
+    #nav {
+        height: 1.625rem; /* 26px */
+        margin: 0 0 0 0.625rem; /* 0px 10px */
+        padding: 0.5rem 0 0; /* 8px */
+
+        @media screen and (max-width: 60rem) /* 960px */ {
+            height: auto;
+            text-align: center;
+
+            & :global(li) {
+                line-height: 2.5em;
+            }
+        }
+
+        :global(menu) {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        :global(li) {
+            display: inline;
+            padding-inline-end: 1.25rem; /* 20px */
+        }
+
+        :global(a) {
+            font-size: 1.1em;
+            color: var(--clr-dark-blue);
+            text-decoration: none;
+            font-weight: bold;
+
+            &:hover,
+            &:global(.is-active) {
+                color: var(--clr-secondary);
+            }
+        }
+    }
+</style>

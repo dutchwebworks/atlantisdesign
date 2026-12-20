@@ -17,3 +17,81 @@ import Menu from "./Menu.astro";
         <p class="right">&copy; Atlantisdesign 2025</p>
     </div>
 </footer>
+
+<style>
+    #footer {
+        width: auto;
+        background: url(/img/footer.jpg) repeat-x center bottom;
+        color: var(--clr-gray);
+        height: 7.5rem; /* 120px */
+        clear: both;
+    }
+
+    #footerContent {
+        width: 60rem; /* 960px */
+        margin: 1.25rem auto 0 auto; /* 20px */
+        padding: 2.5rem 0 0 0; /* 40px 0px */
+
+        @media screen and (max-width: 60rem) /* 960px */ {
+            width: auto;
+            padding-block-start: 1.875rem; /* 30px */
+            padding-block-end: 0;
+            margin-inline-start: 0.625rem; /* 10px */
+            margin-inline-end: 0.625rem; /* 10px */
+        }
+
+        :global(menu) {
+            margin: 0;
+            padding: 0;
+            margin-inline-start: 0;
+        }
+
+        :global(li) {
+            display: inline;
+            padding-inline-end: 0.938rem; /* 15px */
+
+            @media screen and (max-width: 60rem) /* 960px */ {
+                line-height: 2em;
+            }
+        }
+
+        :global(a) {
+            font-size: 1.2em;
+            color: var(--clr-link-blue);
+            text-decoration: none;
+
+            &:hover,
+            &:global(.is-active) {
+                color: var(--clr-white);
+            }
+        }
+
+        p {
+            margin: 1.25rem 0 0 0; /* 20px 0px */
+
+            @media screen and (max-width: 60rem) /* 960px */ {
+                margin: 0;
+            }
+
+            &:hover {
+                color: var(--clr-white);
+            }
+        }
+    }
+
+    #webBadges {
+        float: inline-start;
+        margin: 1.25rem 0 1.25rem 0; /* 20px 20px 0px */
+        padding: 0;
+        width: 37.5rem; /* 600px */
+
+        @media screen and (max-width: 60rem) /* 960px */ {
+            width: auto;
+            display: none;
+        }
+
+        img {
+            margin-inline-end: 1.25rem; /* 20px */
+        }
+    }
+</style>
