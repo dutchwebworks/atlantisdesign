@@ -64,10 +64,8 @@ body.showGrid .container_12 {
     width: 960px;
     margin: 0 auto;
     overflow: hidden;
-}
 
-@media screen and (max-width: 960px) {
-    #wrapper {
+    @media screen and (max-width: 960px) {
         width: auto;
         margin: 0 10px;
         overflow: visible;
@@ -105,10 +103,8 @@ body {
     margin: 0;
     padding: 0;
     color: var(--clr-text);
-}
 
-@media (min-width: 960px) {
-    body {
+    @media (min-width: 960px) {
         background: var(--clr-white) url(/img/mainbg.webp) repeat-x center top;
     }
 }
@@ -232,10 +228,8 @@ form textarea {
 #header {
     height: 185px;
     overflow: hidden;
-}
 
-@media screen and (max-width: 960px) {
-    #header {
+    @media screen and (max-width: 960px) {
         height: 217px;
         position: relative;
         left: -10px;
@@ -281,16 +275,14 @@ form textarea {
     height: 26px;
     margin: 0 0 0px 10px;
     padding: 8px 0 0;
-}
 
-@media screen and (max-width: 960px) {
-    #nav {
+    @media screen and (max-width: 960px) {
         height: auto;
         text-align: center;
-    }
 
-    #nav li {
-        line-height: 2.5em;
+        & li {
+            line-height: 2.5em;
+        }
     }
 }
 
@@ -379,10 +371,8 @@ form textarea {
     border-radius: 8px;
     background: rgb(96, 20, 105);
     background: linear-gradient(0deg, rgba(96, 20, 105, 1) 0%, rgba(119, 25, 130, 1) 100%);
-}
 
-@media screen and (max-width: 960px) {
-    .content h2 {
+    @media screen and (max-width: 960px) {
         padding-bottom: 6px;
     }
 }
@@ -694,10 +684,8 @@ img.gallery_large {
     width: 960px;
     margin: 20px auto 0 auto;
     padding: 40px 0 0 0px;
-}
 
-@media screen and (max-width: 960px) {
-    #footerContent {
+    @media screen and (max-width: 960px) {
         width: auto;
         padding-top: 30px;
         padding-bottom: 0;
@@ -715,10 +703,8 @@ img.gallery_large {
 #footerContent li {
     display: inline;
     padding-right: 15px;
-}
 
-@media screen and (max-width: 960px) {
-    #footerContent li {
+    @media screen and (max-width: 960px) {
         line-height: 2em;
     }
 }
@@ -736,10 +722,8 @@ img.gallery_large {
 
 #footerContent p {
     margin: 20px 0 0 0px;
-}
 
-@media screen and (max-width: 960px) {
-    #footerContent p {
+    @media screen and (max-width: 960px) {
         margin: 0;
     }
 }
@@ -756,10 +740,8 @@ img.gallery_large {
     margin: 20px 0 20px 0px;
     padding: 0;
     width: 600px;
-}
 
-@media screen and (max-width: 960px) {
-    #webBadges {
+    @media screen and (max-width: 960px) {
         width: auto;
         display: none;
     }
