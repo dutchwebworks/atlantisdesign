@@ -61,13 +61,13 @@ body.showGrid {
 ============================================== */
 
 #wrapper {
-    width: 960px;
+    width: 60rem; /* 960px */
     margin: 0 auto;
     overflow: hidden;
 
-    @media screen and (max-width: 960px) {
+    @media screen and (max-width: 60rem) /* 960px */ {
         width: auto;
-        margin: 0 10px;
+        margin: 0 0.625rem; /* 10px */
         overflow: visible;
     }
 }
@@ -75,17 +75,17 @@ body.showGrid {
 /* skip nav for small viewports
 ============================================== */
 
-@media screen and (max-width: 960px) {
+@media screen and (max-width: 60rem) /* 960px */ {
     #skipNav {
         display: block;
-        padding: 10px;
+        padding: 0.625rem; /* 10px */
         text-align: center;
         background: var(--clr-primary);
         color: white;
 
         a {
             color: inherit;
-            font-size: 14px;
+            font-size: 0.875rem; /* 14px */
             font-weight: bold;
             text-decoration: none;
         }
@@ -103,7 +103,7 @@ body {
     padding: 0;
     color: var(--clr-text);
 
-    @media (min-width: 960px) {
+    @media (min-width: 60rem) /* 960px */ {
         background: var(--clr-white) url(/img/mainbg.webp) repeat-x center top;
     }
 }
@@ -132,7 +132,7 @@ a:has(img) {
 }
 
 .astro-code {
-    margin-block-end: 20px;
+    margin-block-end: 1.25rem; /* 20px */
 }
 
 code {
@@ -140,9 +140,9 @@ code {
     color: inherit;
     font-weight: bold;
     font-size: 1.3em;
-    padding: 10px;
-    margin-block-start: 10px;
-    margin-block-end: 10px;
+    padding: 0.625rem; /* 10px */
+    margin-block-start: 0.625rem; /* 10px */
+    margin-block-end: 0.625rem; /* 10px */
     display: block;
     overflow: auto;
 }
@@ -153,7 +153,7 @@ strong {
 }
 
 abbr {
-    border-block-end: 1px dotted var(--clr-purple);
+    border-block-end: 0.063rem dotted var(--clr-purple); /* 1px */
 }
 
 object {
@@ -161,22 +161,22 @@ object {
 }
 
 h3.attention {
-    margin-inline-start: 10px;
-    padding-inline-start: 25px !important;
+    margin-inline-start: 0.625rem; /* 10px */
+    padding-inline-start: 1.563rem !important; /* 25px */
 }
 
 .attention {
-    padding-inline-start: 25px;
-    padding-block-start: 15px;
-    background: url(/img/attention.gif) no-repeat left 10px;
+    padding-inline-start: 1.563rem; /* 25px */
+    padding-block-start: 0.938rem; /* 15px */
+    background: url(/img/attention.gif) no-repeat left 0.625rem; /* 10px */
 }
 
 /* itunes lijst
 ============================================== */
 
 object#iTunesList {
-    margin-block-end: 20px;
-    margin-inline-start: 40px;
+    margin-block-end: 1.25rem; /* 20px */
+    margin-inline-start: 2.5rem; /* 40px */
 }
 
 /* icons
@@ -184,7 +184,7 @@ object#iTunesList {
 
 .iconRss {
     background: url(/img/rss-icon.gif) no-repeat top left;
-    padding: 3px 0 3px 25px;
+    padding: 0.188rem 0 0.188rem 1.563rem; /* 3px 3px 25px */
 }
 
 /* YouTube video's
@@ -192,8 +192,8 @@ object#iTunesList {
 
 dl.youTubes {
     dt {
-        padding-inline-start: 20px;
-        margin-block-end: 5px;
+        padding-inline-start: 1.25rem; /* 20px */
+        margin-block-end: 0.313rem; /* 5px */
         background: url(/upload/youtube_icon.gif) no-repeat top left;
 
         a {
@@ -205,8 +205,8 @@ dl.youTubes {
 
     dd {
         padding: 0;
-        margin-inline-start: 20px;
-        margin-block-end: 20px;
+        margin-inline-start: 1.25rem; /* 20px */
+        margin-block-end: 1.25rem; /* 20px */
         font-size: 1em;
         line-height: 1.4em;
     }
@@ -220,7 +220,7 @@ form {
     input,
     select,
     textarea {
-        border: 1px solid var(--clr-form-border);
+        border: 0.063rem solid var(--clr-form-border); /* 1px */
     }
 }
 
@@ -228,13 +228,13 @@ form {
 ============================================== */
 
 #header {
-    height: 185px;
+    height: 11.563rem; /* 185px */
     overflow: hidden;
 
-    @media screen and (max-width: 960px) {
-        height: 217px;
+    @media screen and (max-width: 60rem) /* 960px */ {
+        height: 13.563rem; /* 217px */
         position: relative;
-        inset-inline-start: -10px;
+        inset-inline-start: -0.625rem; /* -10px */
         background: url(/img/mainbg-small.jpg) repeat-x var(--clr-white) left 0;
     }
 
@@ -261,11 +261,11 @@ form {
 ============================================== */
 
 #nav {
-    height: 26px;
-    margin: 0 0 0px 10px;
-    padding: 8px 0 0;
+    height: 1.625rem; /* 26px */
+    margin: 0 0 0 0.625rem; /* 0px 10px */
+    padding: 0.5rem 0 0; /* 8px */
 
-    @media screen and (max-width: 960px) {
+    @media screen and (max-width: 60rem) /* 960px */ {
         height: auto;
         text-align: center;
 
@@ -282,7 +282,7 @@ form {
 
     li {
         display: inline;
-        padding-inline-end: 20px;
+        padding-inline-end: 1.25rem; /* 20px */
     }
 
     a {
@@ -307,7 +307,7 @@ form {
     height: auto;
     max-width: 100%;
     object-fit: cover;
-    margin-block-end: 15px;
+    margin-block-end: 0.938rem; /* 15px */
 }
 
 /* Content
@@ -326,10 +326,10 @@ form {
 */
 
 .content {
-    width: 960px;
+    width: 60rem; /* 960px */
     font-size: 1em;
-    margin: 0px 0px 20px 0px;
-    padding: 0px 0 0 0px;
+    margin: 0 0 1.25rem 0; /* 0px 0px 20px 0px */
+    padding: 0 0 0 0;
 
     h1 {
         color: var(--clr-secondary);
@@ -337,44 +337,44 @@ form {
         font-size: 2rem;
         font-weight: bold;
         line-height: 2.5rem;
-        margin-inline-end: 10px;
-        margin-block-end: 20px;
+        margin-inline-end: 0.625rem; /* 10px */
+        margin-block-end: 1.25rem; /* 20px */
     }
 
     h2 {
         font-size: 1.4em;
         font-weight: bold;
         color: var(--clr-white);
-        margin: 0px 0 10px 0;
-        padding: 10px 5px 10px 10px;
+        margin: 0 0 0.625rem 0; /* 0px 10px */
+        padding: 0.625rem 0.313rem 0.625rem 0.625rem; /* 10px 5px 10px 10px */
         clear: inline-start;
-        border-radius: 8px;
+        border-radius: 0.5rem; /* 8px */
         background: rgb(96, 20, 105);
         background: linear-gradient(0deg, rgba(96, 20, 105, 1) 0%, rgba(119, 25, 130, 1) 100%);
 
-        @media screen and (max-width: 960px) {
-            padding-block-end: 6px;
+        @media screen and (max-width: 60rem) /* 960px */ {
+            padding-block-end: 0.375rem; /* 6px */
         }
     }
 
     h3 {
         font-size: 1.4em;
         font-weight: bold;
-        margin-block-end: 5px;
+        margin-block-end: 0.313rem; /* 5px */
         color: var(--clr-primary);
     }
 
     h4 {
         font-size: 1.2em;
         font-weight: bold;
-        margin-block-end: 5px;
+        margin-block-end: 0.313rem; /* 5px */
     }
 
     #c2 h4 {
         font-size: 1.1em;
         font-weight: bold;
         color: var(--clr-primary);
-        margin: 0 0 10px 0;
+        margin: 0 0 0.625rem 0; /* 10px */
     }
 
     #c1 h3 {
@@ -382,8 +382,8 @@ form {
     }
 
     ul {
-        margin-block-end: 30px;
-        margin-inline-start: 10px;
+        margin-block-end: 1.875rem; /* 30px */
+        margin-inline-start: 0.625rem; /* 10px */
         line-height: normal;
 
         li {
@@ -395,8 +395,8 @@ form {
 
     p {
         margin-block-start: 0;
-        margin-block-end: 20px;
-        margin-inline-end: 10px;
+        margin-block-end: 1.25rem; /* 20px */
+        margin-inline-end: 0.625rem; /* 10px */
         font-size: 1.2em;
         line-height: 1.5em;
 
@@ -405,13 +405,13 @@ form {
         }
 
         code {
-            margin-inline-start: 0px;
+            margin-inline-start: 0;
         }
     }
 
     code {
         font-size: 1.2em;
-        margin-inline-start: 10px;
+        margin-inline-start: 0.625rem; /* 10px */
     }
 
     a:visited {
@@ -434,7 +434,7 @@ form {
 
     /* special links */
     a[rel="link"] {
-        padding-inline-end: 15px;
+        padding-inline-end: 0.938rem; /* 15px */
         background-image: url(/img/external.gif);
         background-position: center right;
         background-repeat: no-repeat;
@@ -449,10 +449,10 @@ form {
 
 .sIFR-hasFlash h1 {
     visibility: hidden;
-    letter-spacing: -9px !important;
+    letter-spacing: -0.563rem !important; /* -9px */
     font-size: 2.8em !important;
-    margin: 0px 10px 10px 0;
-    padding: 0 30px 0 0;
+    margin: 0 0.625rem 0.625rem 0; /* 0px 10px 10px */
+    padding: 0 1.875rem 0 0; /* 30px */
 }
 
 :where(#intro, .content) a:link {
@@ -467,18 +467,18 @@ form {
 
 :where(#main, #side) ul {
     list-style: none;
-    margin-inline-start: 10px;
+    margin-inline-start: 0.625rem; /* 10px */
     padding: 0;
 }
 
 :where(#main, #side) ul li {
     list-style: none;
     background-image: url(/img/arrow1.gif);
-    background-position: left 2px;
+    background-position: left 0.125rem; /* 2px */
     background-repeat: no-repeat;
     line-height: normal;
-    margin: 0pt 0pt 0pt 00px;
-    padding: 0pt 0pt 10px 15px;
+    margin: 0pt 0pt 0pt 0;
+    padding: 0pt 0pt 0.625rem 0.938rem; /* 10px 15px */
 }
 
 /* homepage > article list
@@ -487,15 +487,15 @@ form {
 .article {
     h3 {
         color: var(--clr-secondary);
-        margin-block-start: 20px !important;
+        margin-block-start: 1.25rem !important; /* 20px */
     }
 
     h4 {
         background-image: url(/img/arrow1.gif);
-        background-position: left 2px;
+        background-position: left 0.125rem; /* 2px */
         background-repeat: no-repeat;
-        margin: 0 0 0 10px;
-        padding: 0 0 10px 15px;
+        margin: 0 0 0 0.625rem; /* 10px */
+        padding: 0 0 0.625rem 0.938rem; /* 10px 15px */
         line-height: normal;
     }
 }
@@ -531,22 +531,22 @@ span.sIFR-alternate {
 ============================================== */
 
 table.design {
-    margin: 20px 0;
+    margin: 1.25rem 0; /* 20px */
     width: 100%;
 
     caption {
         text-align: left;
         font-size: 1.1em;
         font-weight: bold;
-        margin-inline-start: 10px;
+        margin-inline-start: 0.625rem; /* 10px */
     }
 
     th {
-        padding-block-start: 10px;
+        padding-block-start: 0.625rem; /* 10px */
         text-align: left;
-        border-block-end: 1px solid var(--clr-secondary);
+        border-block-end: 0.063rem solid var(--clr-secondary); /* 1px */
         color: var(--clr-secondary);
-        padding: 20px 10px 5px 5px;
+        padding: 1.25rem 0.625rem 0.313rem 0.313rem; /* 20px 10px 5px 5px */
         font-size: 1.4em;
         font-weight: bold;
     }
@@ -556,10 +556,10 @@ table.design {
     }
 
     td {
-        padding: 5px 10px 5px 5px;
+        padding: 0.313rem 0.625rem 0.313rem 0.313rem; /* 5px 10px 5px 5px */
         vertical-align: top;
-        padding-block-end: 5px;
-        padding-inline-end: 10px;
+        padding-block-end: 0.313rem; /* 5px */
+        padding-inline-end: 0.625rem; /* 10px */
         font-size: 1.2em;
         line-height: 1.5em;
 
@@ -581,12 +581,12 @@ table.design {
 ======================= */
 
 .photo {
-    width: 150px;
-    margin: 0 10px 10px 0;
+    width: 9.375rem; /* 150px */
+    margin: 0 0.625rem 0.625rem 0; /* 10px 10px */
     float: inline-start;
 
     img {
-        border: 1px solid var(--clr-dark-blue-alt);
+        border: 0.063rem solid var(--clr-dark-blue-alt); /* 1px */
     }
 }
 
@@ -594,17 +594,17 @@ table.design {
 ======================= */
 
 .bookReview {
-    margin: 10px 0 0px 0px;
-    padding: 0 0 0 0px;
-    border-block-end: 1px solid var(--clr-purple);
+    margin: 0.625rem 0 0 0; /* 10px 0px 0px */
+    padding: 0 0 0 0;
+    border-block-end: 0.063rem solid var(--clr-purple); /* 1px */
     overflow: hidden;
 
     h3 {
-        margin-block-start: 15px !important;
+        margin-block-start: 0.938rem !important; /* 15px */
     }
 
     img {
-        margin-block-end: 20px;
+        margin-block-end: 1.25rem; /* 20px */
     }
 }
 
@@ -612,23 +612,23 @@ table.design {
 ======================= */
 
 img.gallery_thumb {
-    width: 150px;
+    width: 9.375rem; /* 150px */
 }
 
 img.gallery_large {
-    width: 450px;
+    width: 28.125rem; /* 450px */
 }
 
 .gallery_detail a.page_current {
     font-size: 1.5em;
-    padding-inline-end: 5px;
-    padding-inline-start: 5px;
+    padding-inline-end: 0.313rem; /* 5px */
+    padding-inline-start: 0.313rem; /* 5px */
     text-decoration: none;
     font-weight: bold;
 }
 
 #content table.design td img.gallery_thumb {
-    width: 150px;
+    width: 9.375rem; /* 150px */
 }
 
 /* Intro
@@ -637,16 +637,16 @@ img.gallery_large {
 #intro {
     font-size: 1.1em;
     line-height: 1em;
-    margin: 20px 0;
+    margin: 1.25rem 0; /* 20px */
 
     blockquote {
-        margin: 0 10px;
+        margin: 0 0.625rem; /* 10px */
         padding: 0;
-        padding-inline-end: 20px;
+        padding-inline-end: 1.25rem; /* 20px */
         background: url(/img/qoute.gif) no-repeat right bottom;
 
         p {
-            padding-inline-start: 30px;
+            padding-inline-start: 1.875rem; /* 30px */
             font-size: 1.2em;
             font-weight: bold;
             color: var(--clr-primary);
@@ -672,34 +672,34 @@ img.gallery_large {
     width: auto;
     background: url(/img/footer.jpg) repeat-x center bottom;
     color: var(--clr-gray);
-    height: 120px;
+    height: 7.5rem; /* 120px */
     clear: both;
 }
 
 #footerContent {
-    width: 960px;
-    margin: 20px auto 0 auto;
-    padding: 40px 0 0 0px;
+    width: 60rem; /* 960px */
+    margin: 1.25rem auto 0 auto; /* 20px */
+    padding: 2.5rem 0 0 0; /* 40px 0px */
 
-    @media screen and (max-width: 960px) {
+    @media screen and (max-width: 60rem) /* 960px */ {
         width: auto;
-        padding-block-start: 30px;
+        padding-block-start: 1.875rem; /* 30px */
         padding-block-end: 0;
-        margin-inline-start: 10px;
-        margin-inline-end: 10px;
+        margin-inline-start: 0.625rem; /* 10px */
+        margin-inline-end: 0.625rem; /* 10px */
     }
 
     menu {
         margin: 0;
         padding: 0;
-        margin-inline-start: 0px;
+        margin-inline-start: 0;
     }
 
     li {
         display: inline;
-        padding-inline-end: 15px;
+        padding-inline-end: 0.938rem; /* 15px */
 
-        @media screen and (max-width: 960px) {
+        @media screen and (max-width: 60rem) /* 960px */ {
             line-height: 2em;
         }
     }
@@ -716,9 +716,9 @@ img.gallery_large {
     }
 
     p {
-        margin: 20px 0 0 0px;
+        margin: 1.25rem 0 0 0; /* 20px 0px */
 
-        @media screen and (max-width: 960px) {
+        @media screen and (max-width: 60rem) /* 960px */ {
             margin: 0;
         }
 
@@ -733,17 +733,17 @@ img.gallery_large {
 
 #webBadges {
     float: inline-start;
-    margin: 20px 0 20px 0px;
+    margin: 1.25rem 0 1.25rem 0; /* 20px 20px 0px */
     padding: 0;
-    width: 600px;
+    width: 37.5rem; /* 600px */
 
-    @media screen and (max-width: 960px) {
+    @media screen and (max-width: 60rem) /* 960px */ {
         width: auto;
         display: none;
     }
 
     img {
-        margin-inline-end: 20px;
+        margin-inline-end: 1.25rem; /* 20px */
     }
 }
 
@@ -751,49 +751,49 @@ img.gallery_large {
 ============================================== */
 
 #commentform textarea {
-    width: 550px;
+    width: 34.375rem; /* 550px */
 }
 
 #contactDisplay {
-    height: 335px;
+    height: 20.938rem; /* 335px */
 }
 
 #contactDisplay {
-    height: 400px;
+    height: 25rem; /* 400px */
 }
 
 #comment textarea {
-    border: 1px solid var(--clr-light-blue-bg);
+    border: 0.063rem solid var(--clr-light-blue-bg); /* 1px */
 }
 
 #contactForm {
-    margin-block-end: 20px;
+    margin-block-end: 1.25rem; /* 20px */
 
     .formIndent {
-        margin: 20px 0 0 80px;
+        margin: 1.25rem 0 0 5rem; /* 20px 80px */
 
         p {
-            margin: 20px 0pt;
+            margin: 1.25rem 0pt; /* 20px */
         }
     }
 
     p {
-        margin: 0 0 5px 0;
+        margin: 0 0 0.313rem 0; /* 5px */
     }
 
     label {
         display: block;
         float: inline-start;
-        width: 80px;
+        width: 5rem; /* 80px */
     }
 
     input[type=text] {
-        width: 400px;
+        width: 25rem; /* 400px */
     }
 
     textarea {
-        width: 400px;
-        height: 100px;
+        width: 25rem; /* 400px */
+        height: 6.25rem; /* 100px */
     }
 
     :where(input, textarea).validateRequired {
@@ -801,7 +801,7 @@ img.gallery_large {
     }
 
     img#captchaImg {
-        border: 1px solid var(--clr-black);
+        border: 0.063rem solid var(--clr-black); /* 1px */
     }
 }
 
@@ -823,8 +823,8 @@ img.gallery_large {
 
 .float_left {
     float: inline-start;
-    margin-inline-end: 10px;
-    margin-block-end: 5px;
+    margin-inline-end: 0.625rem; /* 10px */
+    margin-block-end: 0.313rem; /* 5px */
 }
 
 .center {
@@ -833,8 +833,8 @@ img.gallery_large {
 
 .float_right {
     float: inline-end;
-    margin-inline-start: 10px;
-    margin-block-end: 5px;
+    margin-inline-start: 0.625rem; /* 10px */
+    margin-block-end: 0.313rem; /* 5px */
 }
 
 .left {
