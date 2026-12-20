@@ -15,21 +15,19 @@ const articles = (await getCollection("articles")).sort((a, b) => b.data.pubDate
             </tr>
         </thead>
         <tbody>
-            {
-                articles.map(({ id, data: { title, description, pubDate } }) => (
-                    <>
-                        <tr>
-                            <td>
-                                <a href={"/artikelen/" + id}>{title}</a>
-                            </td>
-                            <td>{description}</td>
-                            <td class="design__date">
-                                <FormattedDate date={pubDate} />
-                            </td>
-                        </tr>
-                    </>
-                ))
-            }
+            {articles.map(({ id, data: { title, description, pubDate } }) => (
+                <>
+                    <tr>
+                        <td>
+                            <a href={"/artikelen/" + id}>{title}</a>
+                        </td>
+                        <td>{description}</td>
+                        <td class="design__date">
+                            <FormattedDate date={pubDate} />
+                        </td>
+                    </tr>
+                </>
+            ))}
         </tbody>
     </table>
 </section>

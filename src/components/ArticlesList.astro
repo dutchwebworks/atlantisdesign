@@ -9,13 +9,11 @@ const Tag = Astro.props.tag || "h2";
 {heading && <Tag class="headTitle">{heading}</Tag>}
 
 <ul>
-    {
-        articles.map(({ id, data: { title } }) => (
-            <>
-                <li>
-                    <a href={"/artikelen/" + id}>{title}</a>
-                </li>
-            </>
-        ))
-    }
+    {articles.map(({ id, data: { title } }) => (
+        <>
+            <li>
+                <a href={"/artikelen/" + id}>{title}</a>
+            </li>
+        </>
+    ))}
 </ul>

@@ -6,15 +6,13 @@ const wiiLinksCollection = await getCollection("wiiLinks");
 <h2>Wii links</h2>
 
 <ul class="clean">
-    {
-        wiiLinksCollection.map(({ data: { title, url, blank } }) => (
-            <>
-                <li>
-                    <a href={url} target={blank ? "_blank" : null}>
-                        {title}
-                    </a>
-                </li>
-            </>
-        ))
-    }
+    {wiiLinksCollection.map(({ data: { title, url, blank } }) => (
+        <>
+            <li>
+                <a href={url} target={blank ? "_blank" : null}>
+                    {title}
+                </a>
+            </li>
+        </>
+    ))}
 </ul>

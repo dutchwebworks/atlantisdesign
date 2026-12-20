@@ -6,17 +6,15 @@ const menuCollection = await getCollection("menu");
 ---
 
 <menu>
-    {
-        menuCollection.map(({ data: { title, url, accessKey } }) => {
-            return (
-                <>
-                    <li>
-                        <HeaderLink href={url} accesskey={accessKey}>
-                            {title}
-                        </HeaderLink>
-                    </li>
-                </>
-            );
-        })
-    }
+    {menuCollection.map(({ data: { title, url, accessKey } }) => {
+        return (
+            <>
+                <li>
+                    <HeaderLink href={url} accesskey={accessKey}>
+                        {title}
+                    </HeaderLink>
+                </li>
+            </>
+        );
+    })}
 </menu>

@@ -6,15 +6,13 @@ const iphoneAppLinksCollection = await getCollection("iPhoneAppLinks");
 <h2>Coole iPhone applicaties</h2>
 
 <ul class="clean">
-    {
-        iphoneAppLinksCollection.map(({ data: { title, url, blank } }) => (
-            <>
-                <li>
-                    <a href={url} target={blank ? "_blank" : null}>
-                        {title}
-                    </a>
-                </li>
-            </>
-        ))
-    }
+    {iphoneAppLinksCollection.map(({ data: { title, url, blank } }) => (
+        <>
+            <li>
+                <a href={url} target={blank ? "_blank" : null}>
+                    {title}
+                </a>
+            </li>
+        </>
+    ))}
 </ul>

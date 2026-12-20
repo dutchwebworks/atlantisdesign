@@ -33,9 +33,7 @@ const metaData = {
     <meta property="og:type" content="article" slot="begin-head" />
     <meta property="og:url" content={`${Astro.site.href}${`artikelen/${post.id}`}`} slot="begin-head" />
 
-    <Intro>
-        {post.data.description}
-    </Intro>
+    <Intro>{post.data.description}</Intro>
 
     <aside id="side" class="grid_5">
         <ArticlesList heading="Artikelen" />
@@ -46,7 +44,12 @@ const metaData = {
     <main id="main" class="grid_11 omega">
         <h1>{post.data.title}</h1>
 
-        <p><em>Geschreven door {AUTHOR} op <FormattedDate date={post.data.pubDate} /></em></p>
+        <p>
+            <em>
+                Geschreven door{AUTHOR}op
+                <FormattedDate date={post.data.pubDate} />
+            </em>
+        </p>
 
         <Content />
     </main>
