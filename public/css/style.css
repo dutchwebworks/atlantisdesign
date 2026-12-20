@@ -3,14 +3,32 @@
 Swatches
 -----------------------------------------------
 
-Orange			#D64F20		(h1, main title, strong, main nav:hover)
-Purple			#771982		(h2, subheadings)
-Light blue		#0092D2		(h3, intro's, a)
-Dark blue		#014372		(h4, main nav a)
-Dark blue		#02436D		(p, main body tekst)
-Light blue bg	#E2F1F7		(code, background colors)
+Orange			--clr-secondary	(h1, main title, strong, main nav:hover)
+Purple			--clr-purple		(h2, subheadings)
+Light blue		--clr-primary		(h3, intro's, a)
+Dark blue		--clr-dark-blue	(h4, main nav a)
+Dark blue		--clr-text			(p, main body tekst)
+Light blue bg	--clr-light-blue-bg	(code, background colors)
 
 */
+
+:root {
+    --clr-primary: #0092d2;
+    --clr-secondary: #d64f20;
+    --clr-purple: #771982;
+    --clr-dark-blue: #014372;
+    --clr-text: #02436d;
+    --clr-light-blue-bg: #e2f1f7;
+    --clr-grid: #112233;
+    --clr-white: #ffffff;
+    --clr-form-border: #072c58;
+    --clr-navy: #000450;
+    --clr-dark-blue-alt: #0d305a;
+    --clr-gray: #d9d9d9;
+    --clr-link-blue: #1c75a4;
+    --clr-pale-blue: #d9f3ff;
+    --clr-black: #000000;
+}
 
 /* Font
 ============================================== */
@@ -28,7 +46,7 @@ html {
 ============================================== */
 
 body.showGrid {
-    background: #112233 !important;
+    background: var(--clr-grid) !important;
 }
 
 body.showGrid .container_16 {
@@ -36,7 +54,7 @@ body.showGrid .container_16 {
 }
 
 body.showGrid .container_12 {
-    background: url(/img/12_col.gif) #112233 repeat-y top center !important;
+    background: url(/img/12_col.gif) var(--clr-grid) repeat-y top center !important;
 }
 
 /* wrapper
@@ -64,7 +82,7 @@ body.showGrid .container_12 {
         display: block;
         padding: 10px;
         text-align: center;
-        background: #0092d2;
+        background: var(--clr-primary);
         color: white;
     }
 
@@ -86,12 +104,12 @@ body {
     text-align: left;
     margin: 0;
     padding: 0;
-    color: #02436D;
+    color: var(--clr-text);
 }
 
 @media (min-width: 960px) {
     body {
-        background: #fff url(/img/mainbg.webp) repeat-x center top;
+        background: var(--clr-white) url(/img/mainbg.webp) repeat-x center top;
     }
 }
 
@@ -137,11 +155,11 @@ code {
 
 strong {
     font-weight: bold;
-    color: #d64f20;
+    color: var(--clr-secondary);
 }
 
 abbr {
-    border-bottom: 1px dotted #771982;
+    border-bottom: 1px dotted var(--clr-purple);
 }
 
 object {
@@ -186,7 +204,7 @@ dl.youTubes dt {
 }
 
 dl.youTubes dt a {
-    color: #D64F20 !important;
+    color: var(--clr-secondary) !important;
     font-size: 1.2em;
     font-weight: bold;
 }
@@ -205,7 +223,7 @@ dl.youTubes dd {
 form input,
 form select,
 form textarea {
-    border: 1px solid #072C58;
+    border: 1px solid var(--clr-form-border);
 }
 
 /* Header 
@@ -221,7 +239,7 @@ form textarea {
         height: 217px;
         position: relative;
         left: -10px;
-        background: url(/img/mainbg-small.jpg) repeat-x #fff left 0;
+        background: url(/img/mainbg-small.jpg) repeat-x var(--clr-white) left 0;
     }
 }
 
@@ -236,7 +254,7 @@ form textarea {
 
 #header h2#tagline span.head {
     font-family: Verdana;
-    color: #d64f20;
+    color: var(--clr-secondary);
     font-size: 2em;
 }
 
@@ -289,14 +307,14 @@ form textarea {
 
 #nav a {
     font-size: 1.1em;
-    color: #014372;
+    color: var(--clr-dark-blue);
     text-decoration: none;
     font-weight: bold;
 }
 
 #nav a:hover,
 #nav a.is-active {
-    color: #d64f20;
+    color: var(--clr-secondary);
 }
 
 /* Funny page YouTube video's
@@ -334,7 +352,7 @@ form textarea {
 }
 
 .content h1 {
-    color: #d64f20;
+    color: var(--clr-secondary);
     font-family: "OCRAStd", Verdana, Helvetica, Arial, sans-serif;
     font-size: 2rem;
     font-weight: bold;
@@ -354,7 +372,7 @@ form textarea {
 .content h2 {
     font-size: 1.4em;
     font-weight: bold;
-    color: #fff;
+    color: var(--clr-white);
     margin: 0px 0 10px 0;
     padding: 10px 5px 10px 10px;
     clear: left;
@@ -373,7 +391,7 @@ form textarea {
     font-size: 1.4em;
     font-weight: bold;
     margin-bottom: 5px;
-    color: #0092d2;
+    color: var(--clr-primary);
 }
 
 .content h4 {
@@ -385,12 +403,12 @@ form textarea {
 .content #c2 h4 {
     font-size: 1.1em;
     font-weight: bold;
-    color: #0092d2;
+    color: var(--clr-primary);
     margin: 0 0 10px 0;
 }
 
 .content #c1 h3 {
-    color: #D64F20;
+    color: var(--clr-secondary);
 }
 
 .content ul {
@@ -415,7 +433,7 @@ form textarea {
 }
 
 .content p:hover {
-    color: #000450;
+    color: var(--clr-navy);
 }
 
 .content code {
@@ -429,13 +447,13 @@ form textarea {
 
 #intro a:link,
 .content a:link {
-    color: #0092d2;
+    color: var(--clr-primary);
     text-decoration: underline;
     text-align: left;
 }
 
 .content a:visited {
-    color: #0d305a;
+    color: var(--clr-dark-blue-alt);
 }
 
 #intro a:hover,
@@ -451,13 +469,13 @@ form textarea {
 .content h2 a:visited,
 .content h3 a:visited,
 .content h4 a:visited {
-    color: #0d305a;
+    color: var(--clr-dark-blue-alt);
     background-color: transparent;
 }
 
 .content .date {
     font-size: 1em;
-    color: #771982;
+    color: var(--clr-purple);
 }
 
 #main ul,
@@ -482,7 +500,7 @@ form textarea {
 ============================================== */
 
 .article h3 {
-    color: #D64F20;
+    color: var(--clr-secondary);
     margin-top: 20px !important;
 }
 
@@ -540,15 +558,15 @@ table.design caption {
 table.design th {
     padding-top: 10px;
     text-align: left;
-    border-bottom: 1px solid #d64f20;
-    color: #d64f20;
+    border-bottom: 1px solid var(--clr-secondary);
+    color: var(--clr-secondary);
     padding: 20px 10px 5px 5px;
     font-size: 1.4em;
     font-weight: bold;
 }
 
 table.design tr:nth-child(odd) td {
-    background: #E2F1F7;
+    background: var(--clr-light-blue-bg);
 }
 
 table.design td {
@@ -582,7 +600,7 @@ table.design td.design__date {
 }
 
 .photo img {
-    border: 1px solid #0D305A;
+    border: 1px solid var(--clr-dark-blue-alt);
 }
 
 /* Books
@@ -591,7 +609,7 @@ table.design td.design__date {
 .bookReview {
     margin: 10px 0 0px 0px;
     padding: 0 0 0 0px;
-    border-bottom: 1px solid #771982;
+    border-bottom: 1px solid var(--clr-purple);
     overflow: hidden;
 }
 
@@ -647,13 +665,13 @@ img.gallery_large {
     padding-left: 30px;
     font-size: 1.2em;
     font-weight: bold;
-    color: #0092d2;
+    color: var(--clr-primary);
     line-height: 1.8em;
     background: url(/img/qoute.gif) no-repeat left top;
 }
 
 #intro blockquote p:hover {
-    color: #0092d2;
+    color: var(--clr-primary);
 }
 
 #intro p {
@@ -667,7 +685,7 @@ img.gallery_large {
 #footer {
     width: auto;
     background: url(/img/footer.jpg) repeat-x center bottom;
-    color: #d9d9d9;
+    color: var(--clr-gray);
     height: 120px;
     clear: both;
 }
@@ -707,13 +725,13 @@ img.gallery_large {
 
 #footerContent a {
     font-size: 1.2em;
-    color: #1c75a4;
+    color: var(--clr-link-blue);
     text-decoration: none;
 }
 
 #footerContent a:hover,
 #footerContent a.is-active {
-    color: #fff;
+    color: var(--clr-white);
 }
 
 #footerContent p {
@@ -727,7 +745,7 @@ img.gallery_large {
 }
 
 #footerContent p:hover {
-    color: #fff;
+    color: var(--clr-white);
 }
 
 /* webBadges
@@ -791,7 +809,7 @@ img.gallery_large {
 }
 
 #comment textarea {
-    border: 1px solid #E2F1F7;
+    border: 1px solid var(--clr-light-blue-bg);
 }
 
 #contactForm input[type=text] {
@@ -805,11 +823,11 @@ img.gallery_large {
 
 #contactForm input.validateRequired,
 #contactForm textarea.validateRequired {
-    background: #d9f3ff;
+    background: var(--clr-pale-blue);
 }
 
 #contactForm img#captchaImg {
-    border: 1px solid #000000;
+    border: 1px solid var(--clr-black);
 }
 
 /* Common classes 
