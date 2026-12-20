@@ -216,6 +216,7 @@ dl.youTubes {
 ============================================== */
 
 form {
+
     input,
     select,
     textarea {
@@ -386,8 +387,7 @@ form {
         line-height: normal;
 
         li {
-            list-style: square;
-            margin-block-end: 5px;
+            list-style: none;
             font-size: 1.1em;
             line-height: 1.5em;
         }
