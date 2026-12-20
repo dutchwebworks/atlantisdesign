@@ -6,7 +6,8 @@
     "scripts": {
         "dev": "astro dev",
         "start": "astro dev",
-        "build": "astro build",
+        "build": "pnpm run build:css && astro build",
+        "build:css": "esbuild public/css/style.css --minify --outfile=public/css/style.min.css",
         "preview": "astro preview",
         "astro": "astro",
         "format": "prettier --plugin prettier-plugin-astro --write ."
@@ -21,6 +22,7 @@
     "devDependencies": {
         "@tailwindcss/postcss": "^4.3.5",
         "autoprefixer": "^10.7.1",
+        "esbuild": "^0.28.2",
         "postcss": "^8.5.35",
         "prettier": "3.10.1",
         "prettier-plugin-astro": "1.1.2",

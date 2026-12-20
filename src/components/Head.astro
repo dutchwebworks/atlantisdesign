@@ -6,6 +6,7 @@ interface Props {
 }
 
 const { metaData } = Astro.props;
+const styleHref = import.meta.env.PROD ? "/css/style.min.css" : "/css/style.css";
 ---
 
 <meta charset="UTF-8" />
@@ -29,7 +30,7 @@ const { metaData } = Astro.props;
 <link href="/app.webmanifest" rel="manifest" />
 <link href="/themes/ocean-view/img/favicon.ico" rel="icon" type="image/x-icon" />
 <link href="/css/reset_960gs.min.css" rel="stylesheet" type="text/css" media="screen and (min-width: 960px)" />
-<link href="/css/style.css" rel="stylesheet" type="text/css" media="screen" />
+<link href={styleHref} rel="stylesheet" type="text/css" media="screen" />
 <link rel="preload" as="font" href="/fonts/OCRAStd.otf" type="font/opentype" crossorigin />
 
 <script src="/register-sw.js" defer></script>
